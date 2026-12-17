@@ -1,0 +1,4 @@
+node_modules/
+actions_log.jsonl
+*.log
+.DS_Store
